@@ -19,4 +19,9 @@ General Fields
 6. Supplemental.txt - A general purpose message, intended for use with weather interruptions, etc.
 
 Timeouts
+
 Timeouts remaining are stored both as a text file and as an image file. In the configurable output folder where the text values are stored, there should be folders AwayTimeouts and HomeTimeouts.  Png files are used because they support transparency.  There should be 4 image files in each folder: 0Timeouts.png, 1Timeouts.png, 2Timeouts.png, and 4Timeouts.png.  The appropriate file is copied to the configurable output folder when it reflects the number of timeouts remaining as AwayTimeouts.png or HomeTimeouts.png.
+
+Possession
+
+Possession is stored as an image file.  In the configurable output folder where the text values are stored, there should be a folder named Possession.  There should be 2 images in the folder: Possession.png and NonPossesion.png.  The appropriate files are copied to the configurable output folder as AwayPossession.png and HomePossession.png as indicated.
