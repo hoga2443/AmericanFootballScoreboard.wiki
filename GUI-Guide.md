@@ -1,6 +1,6 @@
 # This GUI Guide is current as of version 1.0.4.0
 
-The Scoreboard tab is the primary interface. It allows you to specify all scoreboard values supported by the application.
+The Scoreboard tab is the primary interface. It allows you to specify all scoreboard values supported by the application.<br />
 ![Scoreboard](https://romneyh.com/afs/media/Scoreboard.png)<br />
 The left side is for home team fields. The right side for the away team fields. The center is for shared game fields.
 
@@ -31,7 +31,7 @@ The left side is for home team fields. The right side for the away team fields. 
 
 ***
 
-The File menu options allow you to perform various application functions.
+The File menu options allow you to perform various application functions.<br />
 ![File Menu](https://romneyh.com/afs/media/File.png)<br />
 * "Save HotKeys" saves HotKey settings, the same as clicking on the save button on the HotKeys tab.
 * "Save Settings" saves application settings, the same as clicking on the save button on the Settings tab.
@@ -44,14 +44,23 @@ The Help menu options allow you to perform various support options.
 ![Help Menu](https://romneyh.com/afs/media/Help.png)<br />
 * Report Issue takes you to the project's GitHub [Issues](https://github.com/hoga2443/AmericanFootballScoreboard/issues) page where you can report any issues.
 * Check for Update checks for updates. If there are any updates, you will be notified of them and be given the option to install them. Installing updates requires an application restart for the update to take effect.
-* About takes you tho the project's GitHub [wiki](https://github.com/hoga2443/AmericanFootballScoreboard/wiki) page.
+* About takes you the the project's GitHub [wiki](https://github.com/hoga2443/AmericanFootballScoreboard/wiki) page.
 
 ***
 
-The Hotkeys tab allows you to configure system level HotKeys to allow key strokes or application automation to perform various commands.
+The Hotkeys tab allows you to configure system level HotKeys to allow key strokes or application automation to perform various commands.<br />
 ![HotKeys](https://romneyh.com/afs/media/HotKeys.png)
 
 ***
 
-The Settings tab allows you to configure various application settings.
-![Settings](https://romneyh.com/afs/media/Settings.png)
+The Settings tab allows you to configure various application settings.<br />
+![Settings](https://romneyh.com/afs/media/Settings.png)<br />
+* Default Period Duration sets the time to which the game clock resets.
+* Default Play Clock sets the time to which the play clock resets.
+* Output Folder specifies the operating system folder where value files are stored / written.
+* Goal Distance Label specifies the text to be shown for down-and-distance when it is down-and-goal.
+* Timeouts Per Half specifies the number of timeouts per half (3 or fewer for image compatibility).
+* Refresh Interval (ms) specifies how often the application should update game clock and play clock value files.
+* Auto-Advance Quarter specifies whether the quarter number should move to the next quarter and the game clock should reset automatically when the 1st, 2nd, and 3rd quarters expire.
+* Period Labels specify the text written to the value files for the respective quarters
+Auto Advance Quarter
