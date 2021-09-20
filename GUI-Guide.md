@@ -1,5 +1,6 @@
 # This GUI Guide is current as of version 1.0.4.0
 
+## Scoreboard
 The Scoreboard tab is the primary interface. It allows you to specify all scoreboard values supported by the application.<br />
 ![Scoreboard](https://romneyh.com/afs/media/Scoreboard.png?)<br />
 The left side is for home team fields. The right side for the away team fields. The center is for shared game fields.
@@ -31,7 +32,7 @@ The left side is for home team fields. The right side for the away team fields. 
 * Supplemental is intended to be used to display arbitrary information such as delay information, etc. Text is written to the file when the "Send" button is clicked.
 
 ***
-
+## File Menu
 The File menu options allow you to perform various application functions.<br />
 ![File Menu](https://romneyh.com/afs/media/File.png?)<br />
 * "Save HotKeys" saves HotKey settings, the same as clicking on the save button on the HotKeys tab.
@@ -40,7 +41,7 @@ The File menu options allow you to perform various application functions.<br />
 * "Close" closes the application.
 
 ***
-
+## Help Menu
 The Help menu options allow you to perform various support options.
 ![Help Menu](https://romneyh.com/afs/media/Help.png?)<br />
 * Report Issue takes you to the project's GitHub [Issues](https://github.com/hoga2443/AmericanFootballScoreboard/issues) page where you can report any issues.
@@ -49,11 +50,13 @@ The Help menu options allow you to perform various support options.
 
 ***
 
+## HotKeys
 The Hotkeys tab allows you to configure system level HotKeys to allow key strokes or application automation to perform various commands.<br />
 ![HotKeys](https://romneyh.com/afs/media/HotKeys.png?)
 
 ***
 
+## Settings
 The Settings tab allows you to configure various application settings.<br />
 ![Settings](https://romneyh.com/afs/media/Settings.png?)<br />
 * Default Period Duration sets the time to which the game clock resets.
