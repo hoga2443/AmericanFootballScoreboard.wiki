@@ -5,15 +5,15 @@ The Scoreboard tab is the primary interface. It allows you to specify all scoreb
 The left side is for home team fields. The right side for the away team fields. The center is for shared game fields.
 
 ### Home/Away
-* The display name/mascot for the hope team is entered in the top text box beneath Home or Away Team. The name will be written when focus is lost (press tab or enter).
-* The team's current score is entered in the next lower text box. The 4 score buttons allow you to add 1, 2, 3, or 6 points.  You can manually update the score by typing the value in the score text box. The value will be written when focus is lost (press tab or enter).
+* The display name/mascot for the hope team is entered in the top text box beneath Home or Away Team. The name will be written when focus is lost (press tab).
+* The team's current score is entered in the next lower text box. The 4 score buttons allow you to add 1, 2, 3, or 6 points.  You can manually update the score by typing the value in the score text box. The value will be written when focus is lost (press tab).
 * Possession allows you to indicate which team has possession. Possession may be indicated for one or neither team.
 * Timeout may be increased or decreased by clicking on the respective button. Timeout may also be manually edited with any changes taking immediate effect.
 * The Clear button clears all fields in the Home group box and resets them to default values.
 
 ### Clock
-* The game clock text box shows the time remaining in the period. The game clock can be started or stopped by clicking on the Start Game Clock / Stop Game Clock button. The game clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab or enter).
-* The play clock text box shows the time remaining on the play clock. The play clock can be started or stopped by clicking on the Start Play Clock / Stop Play Clock button. The play clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab or enter).
+* The game clock text box shows the time remaining in the period. The game clock can be started or stopped by clicking on the Start Game Clock / Stop Game Clock button. The game clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab).
+* The play clock text box shows the time remaining on the play clock. The play clock can be started or stopped by clicking on the Start Play Clock / Stop Play Clock button. The play clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab).
 * The "Clear Clocks" button resets both the Game and Play clocks to their default values.
 * The "New Play Clock" button resets the play clock to the default value and starts it.
 
