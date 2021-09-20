@@ -63,4 +63,3 @@ The Settings tab allows you to configure various application settings.<br />
 * Refresh Interval (ms) specifies how often the application should update game clock and play clock value files.
 * Auto-Advance Quarter specifies whether the quarter number should move to the next quarter and the game clock should reset automatically when the 1st, 2nd, and 3rd quarters expire.
 * Period Labels specify the text written to the value files for the respective quarters
-Auto Advance Quarter
