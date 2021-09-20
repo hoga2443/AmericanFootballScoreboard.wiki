@@ -19,6 +19,7 @@ The left side is for home team fields. The right side for the away team fields. 
 
 ### Down - Distance
 * Select the appropriate radio button for the desired down. Distance to achieve a first down can be entered in the "Distance" text box.
+* When the down is set to 1st, distance is set to a default value of 10.
 * Click on the "Goal" button to show the value configured in the settings.
 * Click on the "Clear" button to reset the down to "Blank" and clear the value for distance.
 
