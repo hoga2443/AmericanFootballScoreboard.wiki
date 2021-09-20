@@ -1,0 +1,57 @@
+# This GUI Guide is current as of version 1.0.4.0
+
+The Scoreboard tab is the primary interface. It allows you to specify all scoreboard values supported by the application.
+![Scoreboard](https://romneyh.com/afs/media/Scoreboard.png)<br />
+The left side is for home team fields. The right side for the away team fields. The center is for shared game fields.
+
+### Home/Away
+* The display name/mascot for the hope team is entered in the top text box beneath Home or Away Team. The name will be written when focus is lost (press tab or enter).
+* The team's current score is entered in the next lower text box. The 4 score buttons allow you to add 1, 2, 3, or 6 points.  You can manually update the score by typing the value in the score text box. The value will be written when focus is lost (press tab or enter).
+* Possession allows you to indicate which team has possession. Possession may be indicated for one or neither team.
+* Timeout may be increased or decreased by clicking on the respective button. Timeout may also be manually edited with any changes taking immediate effect.
+* The Clear button clears all fields in the Home group box and resets them to default values.
+
+### Clock
+* The game clock text box shows the time remaining in the period. The game clock can be started or stopped by clicking on the Start Game Clock / Stop Game Clock button. The game clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab or enter).
+* The play clock text box shows the time remaining on the play clock. The play clock can be started or stopped by clicking on the Start Play Clock / Stop Play Clock button. The play clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab or enter).
+* The "Clear Clocks" button resets both the Game and Play clocks to their default values.
+* The "New Play Clock" button resets the play clock to the default value and starts it.
+
+### Down - Distance
+* Select the appropriate radio button for the desired down. Distance to achieve a first down can be entered in the "Distance" text box.
+* Click on the "Goal" button to show the value configured in the settings.
+* Click on the "Clear" button to reset the down to "Blank" and clear the value for distance.
+
+### Period
+* Select the appropriate radio button for the desired period. The text configured in the settings will be written to the file.
+* Arbitrary period text, e.g. OT or OT2 may be displayed by using the last button. Text in the box is immediately written to the file as it is changed.
+
+### Supplemental
+* Supplemental is intended to be used to display arbitrary information such as delay information, etc. Text is written to the file when the "Send" button is clicked.
+
+***
+
+The File menu options allow you to perform various application functions.
+![File Menu](https://romneyh.com/afs/media/File.png)<br />
+* "Save HotKeys" saves HotKey settings, the same as clicking on the save button on the HotKeys tab.
+* "Save Settings" saves application settings, the same as clicking on the save button on the Settings tab.
+* "Open Output Folder" opens the folder, configured in application settings, where files are stored.
+* "Close" closes the application.
+
+***
+
+The Help menu options allow you to perform various support options.
+![Help Menu](https://romneyh.com/afs/media/Help.png)<br />
+* Report Issue takes you to the project's GitHub [Issues](https://github.com/hoga2443/AmericanFootballScoreboard/issues) page where you can report any issues.
+* Check for Update checks for updates. If there are any updates, you will be notified of them and be given the option to install them. Installing updates requires an application restart for the update to take effect.
+* About takes you tho the project's GitHub [wiki](https://github.com/hoga2443/AmericanFootballScoreboard/wiki) page.
+
+***
+
+The Hotkeys tab allows you to configure system level HotKeys to allow key strokes or application automation to perform various commands.
+![HotKeys](https://romneyh.com/afs/media/HotKeys.png)
+
+***
+
+The Settings tab allows you to configure various application settings.
+![Settings](https://romneyh.com/afs/media/Settings.png)
