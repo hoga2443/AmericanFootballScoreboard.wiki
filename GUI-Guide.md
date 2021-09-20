@@ -1,5 +1,3 @@
-# This GUI Guide is current as of version 1.0.4.0
-
 ## Scoreboard
 The Scoreboard tab is the primary interface. It allows you to specify all scoreboard values supported by the application.<br />
 ![Scoreboard](https://romneyh.com/afs/media/Scoreboard.png?)<br />
