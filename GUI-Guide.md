@@ -19,7 +19,8 @@ The left side is for home team fields. The right side for the away team fields. 
 ### Down - Distance
 * Select the appropriate radio button for the desired down. Distance to achieve a first down can be entered in the "Distance" text box.
 * When the down is set to 1st, distance is set to a default value of 10.
-* Click on the "Goal" button to show the value configured in the settings.
+* Click on the "Goal" button to show the value configured in the settings in the distance field.
+* Enter the spot of the ball in the spot field. The spot will be written when focus is lost (press tab).
 * Click on the "Clear" button to reset the down to "Blank" and clear the value for distance.
 
 ### Period
@@ -47,13 +48,11 @@ The Help menu options allow you to perform various support options.
 * About takes you the the project's GitHub [wiki](https://github.com/hoga2443/AmericanFootballScoreboard/wiki) page.
 
 ***
-
 ## HotKeys
 The Hotkeys tab allows you to configure system level HotKeys to allow key strokes or application automation to perform various commands.<br />
 ![HotKeys](https://romneyh.com/afs/media/HotKeys.png?)
 
 ***
-
 ## Settings
 The Settings tab allows you to configure various application settings.<br />
 ![Settings](https://romneyh.com/afs/media/Settings.png?)<br />
