@@ -23,6 +23,9 @@ The left side is for home team fields. The right side for the away team fields. 
 * Enter the spot of the ball in the spot field. The spot will be written when focus is lost (press tab).
 * Click on the "Clear" button to reset the down to "Blank" and clear the value for distance.
 
+### Flag
+* Display the flag image. The flag image will be displayed until the box is unchecked, or the user-configurable time expires, whichever comes first.
+
 ### Period
 * Select the appropriate radio button for the desired period. The text configured in the settings will be written to the file.
 * Arbitrary period text, e.g. OT or OT2 may be displayed by using the last button. Text in the box is immediately written to the file as it is changed.
@@ -62,5 +65,6 @@ The Settings tab allows you to configure various application settings.<br />
 * Goal Distance Label specifies the text to be shown for down-and-distance when it is down-and-goal.
 * Timeouts Per Half specifies the number of timeouts per half (3 or fewer for image compatibility).
 * Refresh Interval (ms) specifies how often the application should update game clock and play clock value files.
+* Flag Display Duration (ms) specifies how often long the flag image should be displayed before it is automatically hidden.
 * Auto-Advance Quarter specifies whether the quarter number should move to the next quarter and the game clock should reset automatically when the 1st, 2nd, and 3rd quarters expire.
 * Period Labels specify the text written to the value files for the respective quarters
