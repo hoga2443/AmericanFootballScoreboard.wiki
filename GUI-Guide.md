@@ -14,7 +14,8 @@ The left side is for home team fields. The right side for the away team fields. 
 * The game clock text box shows the time remaining in the period. The game clock can be started or stopped by clicking on the Start Game Clock / Stop Game Clock button. The game clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab).
 * The play clock text box shows the time remaining on the play clock. The play clock can be started or stopped by clicking on the Start Play Clock / Stop Play Clock button. The play clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab).
 * The "Clear Clocks" button resets both the Game and Play clocks to their default values.
-* The "New Play Clock" button resets the play clock to the default value and starts it.
+* The "New Default Play" button resets the play clock to the default play clock value (as configured in the settings) and starts it.
+* The "New Short Play" button resets the play clock to the short play clock value (as configured in the settings) and starts it.
 
 ### Down - Distance
 * Select the appropriate radio button for the desired down. Distance to achieve a first down can be entered in the "Distance" text box.
@@ -28,7 +29,7 @@ The left side is for home team fields. The right side for the away team fields. 
 
 ### Period
 * Select the appropriate radio button for the desired period. The text configured in the settings will be written to the file.
-* Arbitrary period text, e.g. OT or OT2 may be displayed by using the last button. Text in the box is immediately written to the file as it is changed.
+* Arbitrary period text, e.g. OT or OT2 may be displayed by using the button beside the text box. Text in the box is immediately written to the file as it is changed.
 
 ### Supplemental
 * Supplemental is intended to be used to display arbitrary information such as delay information, etc. Text is written to the file when the "Send" button is clicked.
@@ -60,11 +61,14 @@ The Hotkeys tab allows you to configure system level HotKeys to allow key stroke
 The Settings tab allows you to configure various application settings.<br />
 ![Settings](https://romneyh.com/afs/media/Settings.png)<br />
 * Default Period Duration sets the time to which the game clock resets.
-* Default Play Clock sets the time to which the play clock resets.
+* Default Play Clock sets the time to which the play clock resets for the default time.
+* Short Play Clock sets the time to which the play clock resets for the short time.
 * Output Folder specifies the operating system folder where value files are stored / written.
 * Goal Distance Label specifies the text to be shown for down-and-distance when it is down-and-goal.
 * Timeouts Per Half specifies the number of timeouts per half (3 or fewer for image compatibility).
 * Refresh Interval (ms) specifies how often the application should update game clock and play clock value files.
 * Flag Display Duration (ms) specifies how often long the flag image should be displayed before it is automatically hidden.
 * Auto-Advance Quarter specifies whether the quarter number should move to the next quarter and the game clock should reset automatically when the 1st, 2nd, and 3rd quarters expire.
-* Period Labels specify the text written to the value files for the respective quarters
+* Always on Top specifies whether the scoreboard application should try to stay on top of other applications.
+* Down Labels specify the text written to the value files for the respective downs.
+* Period Labels specify the text written to the value files for the respective quarters.
