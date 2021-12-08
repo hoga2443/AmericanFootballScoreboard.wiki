@@ -9,6 +9,7 @@ The left side is for home team fields. The right side for the away team fields. 
 * Possession allows you to indicate which team has possession. Possession may be indicated for one or neither team.
 * Timeout may be increased or decreased by clicking on the respective button. Timeout may also be manually edited with any changes taking immediate effect.
 * The Clear button clears all fields in the Home group box and resets them to default values.
+* The # fields at the bottom of the respective group boxes are for displaying an image of the specified player. Enter the file name (I recommend naming image files for the player's respective jersey numbers), then press enter or click on the "Show" button. To hide the image, click on the "Hide" button.
 
 ### Clock
 * The game clock text box shows the time remaining in the period. The game clock can be started or stopped by clicking on the Start Game Clock / Stop Game Clock button. The game clock can be manually set to an arbitrary time. The time will be written when focus is lost (press tab).
@@ -68,6 +69,8 @@ The Settings tab allows you to configure various application settings.<br />
 * Timeouts Per Half specifies the number of timeouts per half (3 or fewer for image compatibility).
 * Refresh Interval (ms) specifies how often the application should update game clock and play clock value files.
 * Flag Display Duration (ms) specifies how often long the flag image should be displayed before it is automatically hidden.
+* Field Goal Message specifies a text message which may be displayed after 3 points are added to the scoreboard using the button.
+* Touchdown Message specifies a text message which may be displayed after 6 points are added to the scoreboard using the button.
 * Auto-Advance Quarter specifies whether the quarter number should move to the next quarter and the game clock should reset automatically when the 1st, 2nd, and 3rd quarters expire.
 * Always on Top specifies whether the scoreboard application should try to stay on top of other applications.
 * Down Labels specify the text written to the value files for the respective downs.
