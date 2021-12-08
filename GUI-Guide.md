@@ -1,6 +1,6 @@
 ## Scoreboard
 The Scoreboard tab is the primary interface. It allows you to specify all scoreboard values supported by the application.<br />
-![Scoreboard](https://romneyh.com/afs/media/Scoreboard.png)<br />
+![Scoreboard](https://romneyh.com/afs/media/Scoreboard.png?)<br />
 The left side is for home team fields. The right side for the away team fields. The center is for shared game fields.
 
 ### Home/Away
@@ -38,7 +38,7 @@ The left side is for home team fields. The right side for the away team fields. 
 ***
 ## File Menu
 The File menu options allow you to perform various application functions.<br />
-![File Menu](https://romneyh.com/afs/media/File.png)<br />
+![File Menu](https://romneyh.com/afs/media/File.png?)<br />
 * "Save HotKeys" saves HotKey settings, the same as clicking on the save button on the HotKeys tab.
 * "Save Settings" saves application settings, the same as clicking on the save button on the Settings tab.
 * "Open Output Folder" opens the folder, configured in application settings, where files are stored.
@@ -47,7 +47,7 @@ The File menu options allow you to perform various application functions.<br />
 ***
 ## Help Menu
 The Help menu options allow you to perform various support options.
-![Help Menu](https://romneyh.com/afs/media/Help.png)<br />
+![Help Menu](https://romneyh.com/afs/media/Help.png?)<br />
 * Report Issue takes you to the project's GitHub [Issues](https://github.com/hoga2443/AmericanFootballScoreboard/issues) page where you can report any issues.
 * Check for Update checks for updates. If there are any updates, you will be notified of them and be given the option to install them. Installing updates requires an application restart for the update to take effect.
 * About takes you the the project's GitHub [wiki](https://github.com/hoga2443/AmericanFootballScoreboard/wiki) page.
@@ -60,7 +60,7 @@ The Hotkeys tab allows you to configure system level HotKeys to allow key stroke
 ***
 ## Settings
 The Settings tab allows you to configure various application settings.<br />
-![Settings](https://romneyh.com/afs/media/Settings.png)<br />
+![Settings](https://romneyh.com/afs/media/Settings.png?)<br />
 * Default Period Duration sets the time to which the game clock resets.
 * Default Play Clock sets the time to which the play clock resets for the default time.
 * Short Play Clock sets the time to which the play clock resets for the short time.
