@@ -7,3 +7,10 @@
 2 files: Flag.png and NoFlag.png are stored in the output folder in a sub-folder named Flag.  When Flag is selected, the file Flag.png is copied to the output folder as Flag.png.  When the flag is not to be shown, the file NoFlag.png is copied to the output folder as Flag.png.
 ## Possession
 3 files: AwayPossession.png, HomePossession.png, and NonPossession.png are stored in the output folder in a sub-folder named Possession.  When a team is marked as having possession, the respective file (AwayPossession.png or HomePossession.png) is copied to the output folder as AwayPossession.png or HomePossession.png.  NonPossession.png is copied to the output folder for the other team.
+
+# Player Images
+## Away Players
+Images of away team players are stored in the output folder in a sub-folder name AwayPlayers. Images must be png (to support transparancy). A file named "Blank.png" should also be in the folder for when no player image is displayed. The name of each file must be unique and the file will be loaded by filename.
+## Home Players
+Images of home team players are stored in the output folder in a sub-folder name HomePlayers. A file named "Blank.png" should also be in the folder for when no player image is displayed. The name of each file must be unique and the file will be loaded by filename.
+
